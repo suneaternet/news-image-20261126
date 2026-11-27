@@ -23,6 +23,12 @@ Sky Sports, TalkMarkets and Europe Says (see SOURCES line on the poster):
   to launch 1m satellites; SoftBank to put $2bn into Intel.
 - NFL Thanksgiving: Bears 39-35 Lions (Williams to Odunze, 3 sec left);
   Eagles 39-38 Cowboys (record 21-point comeback, Elliott 59-yd FG).
+
+Revision 27 Nov 2026: markets card vertical rhythm tightened -- the
+"NASDAQ FUT +0.8%" footer line sat only 2px above the card's bottom
+edge. Headline lines, gold rule, bars and footer all moved up so the
+last line now ends 14px above the edge. Oil figures re-verified the
+same day (WSJ/Vantage: Brent ~$95, WTI ~$84 on 26 Nov) -- unchanged.
 """
 
 import hashlib
@@ -223,19 +229,19 @@ def draw():
     c.card(664, 140, 328, 328)
     c.text("MARKETS", 684, 158, 2, RED)
     c.text("ASIA RALLIES AS", 684, 190, 3, INK)
-    c.text("TARIFF FEARS", 684, 218, 3, INK)
-    c.text("EASE", 684, 246, 3, INK)
-    c.rect(684, 276, 288, 3, GOLD)
-    bars = [("NIKKEI 57,499 +0.9%", 290, 144),
-            ("KOSPI 4,711 +0.3%", 326, 48),
-            ("STOXX 600 +1.8%", 362, 288)]
+    c.text("TARIFF FEARS", 684, 216, 3, INK)
+    c.text("EASE", 684, 242, 3, INK)
+    c.rect(684, 270, 288, 3, GOLD)
+    bars = [("NIKKEI 57,499 +0.9%", 284, 144),
+            ("KOSPI 4,711 +0.3%", 316, 48),
+            ("STOXX 600 +1.8%", 348, 288)]
     for label, ly, bw in bars:
         c.text(label, 684, ly, 2, INK)
         c.rect(684, ly + 18, bw, 10, GREEN)
-    c.text("US MARKETS CLOSED FOR", 684, 398, 2, GREY)
-    c.text("THANKSGIVING.", 684, 416, 2, GREY)
-    c.text("S&P FUT +0.5%", 684, 434, 2, GREY)
-    c.text("NASDAQ FUT +0.8%", 684, 452, 2, GREY)
+    c.text("US MARKETS CLOSED FOR", 684, 386, 2, GREY)
+    c.text("THANKSGIVING.", 684, 404, 2, GREY)
+    c.text("S&P FUT +0.5%", 684, 422, 2, GREY)
+    c.text("NASDAQ FUT +0.8%", 684, 440, 2, GREY)
 
     # ---- Middle row: trade / Cairo / tech --------------------------------
     # Trade
